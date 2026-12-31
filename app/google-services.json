@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "669019992787",
+    "firebase_url": "https://desa-jawi-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "desa-jawi",
+    "storage_bucket": "desa-jawi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669019992787:android:78d5a4dab5b57b813e9a26",
+        "android_client_info": {
+          "package_name": "desajawi.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "669019992787-glvsor27t5gk3nkqfmj79tq71d9d43t7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUhHEhuNU1sc9BqMIxRObx30mDGuaBYwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "669019992787-glvsor27t5gk3nkqfmj79tq71d9d43t7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
